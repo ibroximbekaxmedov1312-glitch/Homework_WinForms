@@ -1,0 +1,16 @@
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\bin\Debug\net11.0-windows\Homework_WinForms.exe
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\bin\Debug\net11.0-windows\Homework_WinForms.deps.json
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\bin\Debug\net11.0-windows\Homework_WinForms.runtimeconfig.json
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\bin\Debug\net11.0-windows\Homework_WinForms.runtimeconfig.dev.json
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\bin\Debug\net11.0-windows\Homework_WinForms.dll
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\bin\Debug\net11.0-windows\Homework_WinForms.pdb
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\obj\Debug\net11.0-windows\Homework_WinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\obj\Debug\net11.0-windows\Homework_WinForms.AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\obj\Debug\net11.0-windows\Homework_WinForms.AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\obj\Debug\net11.0-windows\Homework_WinForms.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\obj\Debug\net11.0-windows\Homework_WinForms.dll
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\obj\Debug\net11.0-windows\refint\Homework_WinForms.dll
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\obj\Debug\net11.0-windows\Homework_WinForms.pdb
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\obj\Debug\net11.0-windows\Homework_WinForms.genruntimeconfig.cache
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\obj\Debug\net11.0-windows\ref\Homework_WinForms.dll
+C:\Users\Lenovo\OneDrive\Desktop\dz_again\Homework_WinForms\obj\Debug\net11.0-windows\Homework.F7A2023D.Up2Date
